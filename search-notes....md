@@ -1,3 +1,9 @@
+Existing USEP Search:
+
+<https://library.brown.edu/projects/usep/search/>
+
+---
+
 Alternate faceted search results...
 
 <https://library.brown.edu/titles/search?q=history>
