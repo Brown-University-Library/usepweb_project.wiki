@@ -16,14 +16,9 @@ Example search and list of problems...
 
 ---
 ---
+Other faceted search examples (no search yet performed) examples...
 
-Alternate faceted search results...
-
-<https://library.brown.edu/titles/search?q=history>
-
----
-
-Default pages (no search yet performed) examples...
+- <https://library.brown.edu/titles/search?q=history>
 
 - Library catalog: <https://search.library.brown.edu/catalog/?f%5Bformat%5D%5B%5D=Book>
 
