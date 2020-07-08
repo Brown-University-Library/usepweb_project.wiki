@@ -6,7 +6,7 @@ Existing USEP Search:
 
 Example search and list of problems...
 
-- A search on [marble](https://library.brown.edu/projects/usep/search/results/?text=marble&status=transcription&notBefore=&notAfter=&date_type=inclusive&fake=hide
+- A search on [marble](https://library.brown.edu/projects/usep/search/results/?text=marble&status=transcription&notBefore=&notAfter=&date_type=inclusive&fake=hide)
 
     - Too many names (show some and 'Show More'?)
 
