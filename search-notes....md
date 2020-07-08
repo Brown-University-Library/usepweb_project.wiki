@@ -6,13 +6,13 @@ Existing USEP Search:
 
 Example search and list of problems...
 
-A search on marble...
+- A search on [marble](https://library.brown.edu/projects/usep/search/results/?text=marble&status=transcription&notBefore=&notAfter=&date_type=inclusive&fake=hide
 
-<https://library.brown.edu/projects/usep/search/results/?text=marble&status=transcription&notBefore=&notAfter=&date_type=inclusive&fake=hide>
+    - Too many names (show some and 'Show More'?)
 
-Problems...
+- A search on [columbarium](https://library.brown.edu/projects/usep/search/results/?text=columbarium&status=transcription&notBefore=&notAfter=&date_type=inclusive&fake=hide)
 
-- Too many names (show some and 'Show More'?)
+    - Shows no results, indicating that full-text is not being searched
 
 ---
 ---
