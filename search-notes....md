@@ -16,6 +16,17 @@ Example search and list of problems...
 
 ---
 ---
+
+Advanced search issues...
+
+- It's not obvious that to get this advanced search, [on the word marble and the genre building](https://library.brown.edu/projects/usep/search/results/?text=marble&status=transcription&notBefore=&notAfter=&date_type=inclusive&text_genre=building&fake=hide), you have to: 
+
+* type in the word marble in the 'regular' search, then 
+* click 'advanced search' and select the building genre, then
+* click the 'search' button.
+
+---
+---
 Other faceted search examples (no search yet performed) examples...
 
 - <https://library.brown.edu/titles/search?q=history>
